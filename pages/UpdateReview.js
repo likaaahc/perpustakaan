@@ -25,7 +25,7 @@ export default function UpdateReview({ route, navigation }) {
 
   const fetchReview = async () => {
     try {
-      const res = await axios.get(`http://192.168.225.23:8080/review/${id}`);
+      const res = await axios.get(`http://192.168.73.23:8080/review/${id}`);
       setReview(res.data);
     } catch (err) {
       console.log("Gagal ambil review:", err.message);
@@ -97,7 +97,7 @@ export default function UpdateReview({ route, navigation }) {
     return;
   }
 
-      await axios.put(`http://192.168.225.23:8080/review/${id}`, formData, {
+      await axios.put(`http://192.168.73.23:8080/review/${id}`, formData, {
         headers: {
           "Content-Type": "multipart/form-data",
         },
@@ -188,7 +188,7 @@ export default function UpdateReview({ route, navigation }) {
       <Text style={styles.label}>📷 Foto</Text>
       {review.fileFoto?.startsWith("uploads") ? (
         <Image
-          source={{ uri: `http://192.168.225.23:8080/${review.fileFoto.replace(/\\/g, "/")}` }}
+          source={{ uri: `http://192.168.73.23:8080/${review.fileFoto.replace(/\\/g, "/")}` }}
           style={styles.image}
         />
       ) : review.fileFoto ? (

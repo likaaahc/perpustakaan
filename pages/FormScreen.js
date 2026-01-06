@@ -87,7 +87,7 @@ export default function FormScreen({ navigation }) {
     console.log("Data akan dikirim:", data);
 
     try {
-      await axios.post("http://192.168.225.23:8080/review/addReviews", data, {
+      await axios.post("http://192.168.73.23:8080/review/addReviews", data, {
         headers: { "Content-Type": "application/json" },
         timeout: 10000,
       });

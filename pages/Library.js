@@ -97,11 +97,9 @@ const searchLibraries = async () => {
     setLoading(true);
     setError(null);
 
-    // Ambil input pencarian dari user
     const inputQuery = searchQuery.trim();
     const lowerQuery = inputQuery.toLowerCase();
 
-    // Step 1: Gabungkan dengan keyword default
     let combinedQuery = inputQuery;
     if (
       !lowerQuery.includes("gramedia") &&

@@ -9,7 +9,7 @@ import MainTabs from "./navigation/MainTabs";
 import FormScreen from "./pages/FormScreen";
 import Home from "./pages/Home";
 import UpdateReview from "./pages/UpdateReview";
-import { LanguageProvider } from "./util/LanguageContext"; // ⬅️ import provider
+import { LanguageProvider } from "./util/LanguageContext"; 
 
 const Stack = createNativeStackNavigator();
 
